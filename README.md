@@ -9,7 +9,7 @@ I maintain [Foam](https://github.com/foambubble/foam), an open-source personal k
 - **Foam**:
   - [https://foam.md](https://foam.md)
   - [https://github.com/foambubble/foam](https://github.com/foambubble/foam)
-- 📱 **Foam mobile** (coming soon): your Foam notes on iOS and Android. [Join the waitlist]([WAITLIST-FORM-LINK](https://docs.google.com/forms/d/e/1FAIpQLSdAwNQcTVPwv1JrID4ZkG--Oyu5ljx7e0OWpTlQpQMTHOsc1g/viewform)
+- 📱 **Foam mobile** (coming soon): your Foam notes on iOS and Android. [Join the waitlist](https://docs.google.com/forms/d/e/1FAIpQLSdAwNQcTVPwv1JrID4ZkG--Oyu5ljx7e0OWpTlQpQMTHOsc1g/viewform)
 - **Startups**: helping founders with tech, product and business decisions
  
 #### 🔭 Exploring
